@@ -1,0 +1,37 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+dist/
+build/
+
+# Vite
+.vite/
+.vite_cache/
+
+# Env
+.env
+.env.local
+
+# Docker
+*.log
+docker-data/
+
+# System
+.DS_Store
+
+# JetBrains / VSCode
+.idea/
+.vscode/
+
+# Backend runtime
+backend/node_modules/
+frontend/node_modules/
+
+# Python temp
+__pycache__/
+
+# Project folders you didn’t mean to push
+intelli_code_navigator/
+CodeBrain/
+jack_projects_ready_to_run/
