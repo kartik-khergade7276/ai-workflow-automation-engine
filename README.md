@@ -1,6 +1,6 @@
-# AI Workflow Automation Engine — React, Node.js, PostgreSQL, n8n, LLMs
+# AI Workflow Automation Engine
 
-This is a ready-to-run demo project for the **AI Workflow Automation Engine** you can showcase on your resume.
+
 
 ## What it demonstrates
 
